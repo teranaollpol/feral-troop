@@ -6,3 +6,4 @@
 - 2025-07-09: add opensea metadata fields
 - 2025-07-22: fix mint logic edge case
 - 2025-07-23: wire up wallet connect
+- 2025-07-23: add events for tracking
