@@ -7,3 +7,4 @@
 - 2025-07-22: fix mint logic edge case
 - 2025-07-23: wire up wallet connect
 - 2025-07-23: add events for tracking
+- 2025-07-25: add collection config
