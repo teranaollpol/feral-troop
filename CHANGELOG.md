@@ -11,3 +11,4 @@
 - 2025-07-25: fix royalty calculation
 - 2025-07-26: add .env.example
 - 2025-07-26: fix nonce handling in mint
+- 2025-09-03: document deployment steps
