@@ -14,3 +14,4 @@
 - 2025-09-03: document deployment steps
 - 2025-09-04: add collection config
 - 2025-09-06: add events for tracking
+- 2025-09-06: add metadata generation script
