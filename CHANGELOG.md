@@ -13,3 +13,4 @@
 - 2025-07-26: fix nonce handling in mint
 - 2025-09-03: document deployment steps
 - 2025-09-04: add collection config
+- 2025-09-06: add events for tracking
