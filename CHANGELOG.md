@@ -17,3 +17,4 @@
 - 2025-09-06: add metadata generation script
 - 2025-09-06: add initial project scaffold
 - 2025-09-08: refactor contract for gas efficiency
+- 2025-09-11: configure hardhat network
