@@ -23,3 +23,4 @@
 - 2025-09-16: clean up unused imports
 - 2025-09-16: add CI workflow
 - 2025-09-17: add opensea metadata fields
+- 2025-09-18: fix royalty calculation
