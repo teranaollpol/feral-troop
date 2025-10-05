@@ -30,3 +30,4 @@
 - 2025-10-01: update contract compiler
 - 2025-10-02: add tests for the allowlist
 - 2025-10-05: tweak gas limits in config
+- 2025-10-05: add opensea metadata fields
