@@ -29,3 +29,4 @@
 - 2025-09-29: improve error handling in deploy script
 - 2025-10-01: update contract compiler
 - 2025-10-02: add tests for the allowlist
+- 2025-10-05: tweak gas limits in config
