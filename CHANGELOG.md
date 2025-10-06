@@ -31,3 +31,4 @@
 - 2025-10-02: add tests for the allowlist
 - 2025-10-05: tweak gas limits in config
 - 2025-10-05: add opensea metadata fields
+- 2025-10-06: add metadata generation script
