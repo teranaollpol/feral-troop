@@ -33,3 +33,4 @@
 - 2025-10-05: add opensea metadata fields
 - 2025-10-06: add metadata generation script
 - 2025-10-06: add .env.example
+- 2025-10-06: add whitelist merkle verification
