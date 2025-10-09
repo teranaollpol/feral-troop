@@ -35,3 +35,4 @@
 - 2025-10-06: add .env.example
 - 2025-10-06: add whitelist merkle verification
 - 2025-10-07: clean up unused imports
+- 2025-10-09: reduce contract size
