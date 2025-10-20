@@ -37,3 +37,4 @@
 - 2025-10-07: clean up unused imports
 - 2025-10-09: reduce contract size
 - 2025-10-10: add CI workflow
+- 2025-10-20: tweak gas limits in config
