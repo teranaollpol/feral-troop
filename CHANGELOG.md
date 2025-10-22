@@ -39,3 +39,4 @@
 - 2025-10-10: add CI workflow
 - 2025-10-20: tweak gas limits in config
 - 2025-10-20: add frontend skeleton
+- 2025-10-22: add metadata generation script
