@@ -40,3 +40,4 @@
 - 2025-10-20: tweak gas limits in config
 - 2025-10-20: add frontend skeleton
 - 2025-10-22: add metadata generation script
+- 2025-10-22: clean up unused imports
