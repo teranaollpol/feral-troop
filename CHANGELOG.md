@@ -45,3 +45,4 @@
 - 2025-10-29: clean up unused imports
 - 2025-10-29: reduce contract size
 - 2025-11-01: document deployment steps
+- 2025-11-15: add collection config
