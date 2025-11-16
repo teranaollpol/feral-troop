@@ -47,3 +47,4 @@
 - 2025-11-01: document deployment steps
 - 2025-11-15: add collection config
 - 2025-11-16: add batch mint support
+- 2025-11-16: add CI workflow
