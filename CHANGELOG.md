@@ -49,3 +49,4 @@
 - 2025-11-16: add batch mint support
 - 2025-11-16: add CI workflow
 - 2025-11-16: document deployment steps
+- 2025-12-03: bump dependency versions
