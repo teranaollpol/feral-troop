@@ -50,3 +50,4 @@
 - 2025-11-16: add CI workflow
 - 2025-11-16: document deployment steps
 - 2025-12-03: bump dependency versions
+- 2025-12-05: add .env.example
