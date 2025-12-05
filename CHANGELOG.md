@@ -52,3 +52,4 @@
 - 2025-12-03: bump dependency versions
 - 2025-12-05: add .env.example
 - 2025-12-05: improve error handling in deploy script
+- 2025-12-05: configure hardhat network
