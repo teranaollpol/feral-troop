@@ -53,3 +53,4 @@
 - 2025-12-05: add .env.example
 - 2025-12-05: improve error handling in deploy script
 - 2025-12-05: configure hardhat network
+- 2026-01-05: fix mint logic edge case
