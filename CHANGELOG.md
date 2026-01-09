@@ -57,3 +57,4 @@
 - 2026-01-08: add batch mint support
 - 2026-01-09: optimize tokenURI loop
 - 2026-01-09: style landing page
+- 2026-01-09: wire up wallet connect
