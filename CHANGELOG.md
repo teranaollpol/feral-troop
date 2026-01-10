@@ -58,3 +58,4 @@
 - 2026-01-09: optimize tokenURI loop
 - 2026-01-09: style landing page
 - 2026-01-09: wire up wallet connect
+- 2026-01-10: improve error handling in deploy script
